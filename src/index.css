@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+
+
+@import "tailwindcss";
+
+@theme {
+  --font-italianno: "Italianno", cursive;
+  --font-tangerine: "Tangerine", cursive;
+
+}
+:root{
+
+  background: #d3d4dd;
+}
+

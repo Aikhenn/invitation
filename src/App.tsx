@@ -8,11 +8,10 @@ import design from "./assets/design.png";
 import design2 from "./assets/design2.png";
 import design3 from "./assets/design3.png";
 
-
 import { Button } from "./components/ui/button";
 import Namelist from "./components/nameList";
 import { roses18Names, candles18Names, bills18Names } from "./data/names";
-import { Icon } from '@iconify-icon/react';
+import { Icon } from "@iconify-icon/react";
 
 function App() {
   return (
@@ -63,14 +62,10 @@ function App() {
         <p className="text-base sm:text-lg">
           as I celebrate the beginning of a new chapter in my life
         </p>
-          <img 
-            src={design3}
-            width={100}
-            color="#1E2F5C"
-            className="my-4"
-          />
+        <img src={design3} width={100} color="#1E2F5C" className="my-4" />
         <p className=" text-sm sm:text-base">
-          Please RSVP before <strong>February 8, 2026</strong> so we can reserve a place for you
+          Please RSVP before <strong>February 8, 2026</strong> so we can reserve
+          a place for you
         </p>
 
         <Button asChild className="m-6 px-8 py-4 text-base sm:text-lg">
@@ -84,117 +79,133 @@ function App() {
         </Button>
       </section>
 
-      <section className=" w-full items-center mt-14 ">
-          <h3 className="text-6xl font-bold mb-6 font-tangerine text-[#1E2F5C]">Event Details</h3>
+      <section className="w-full flex flex-col items-center mt-14 px-6 sm:px-10 lg:px-20 text-center">
+        <h3 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-8 font-tangerine text-[#1E2F5C]">
+          Event Details
+        </h3>
 
-          {/* grid*/}
-          <div className="grid grid-cols-3 px-20">
-
-            <div>
-              <Icon icon="mdi-light:clock" width={80} />
-              <h4>Dress Codes</h4>
-              <div className="flex w-full p-6 gap-4 justify-center items-center ">
-                <div className="w-20 h-20  bg-white rounded-full"/>
-                <div className="w-20 h-20  bg-[#1E2F5C] rounded-full"/>
-                <div className="w-20 h-20  bg-black rounded-full"/>
-
-              </div>
+        {/* Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 w-full">
+          {/* Dress Codes */}
+          <div className="flex flex-col items-center">
+            <Icon
+              icon="mdi-light:clock"
+              width={70}
+              className="text-[#1E2F5C]"
+            />
+            <h4 className="mt-4 text-lg font-semibold">Dress Codes</h4>
+            <div className="flex flex-wrap justify-center gap-4 p-4">
+              <div className="w-16 h-16 bg-white rounded-full border border-gray-300" />
+              <div className="w-16 h-16 bg-[#1E2F5C] rounded-full" />
+              <div className="w-16 h-16 bg-black rounded-full" />
             </div>
+          </div>
 
-            <div>
-              <Icon icon="mdi:account-tie-outline" width={80} />
-              <h4 className="mb-8 font-bold" >What to Wear</h4>
-              <div className="italic text-xl">
-                <p>Formal or Semi-Formal Attire, </p>
-                <p>We Can’t Wait to See You!</p>
-              </div>
-     
+          {/* What to Wear */}
+          <div className="flex flex-col items-center">
+            <Icon
+              icon="mdi:account-tie-outline"
+              width={70}
+              className="text-[#1E2F5C]"
+            />
+            <h4 className="mt-4 mb-4 text-lg font-bold">What to Wear</h4>
+            <div className="italic text-base sm:text-lg">
+              <p>Formal or Semi-Formal Attire,</p>
+              <p>We Can’t Wait to See You!</p>
             </div>
+          </div>
 
-            <div>
-              <Icon icon="material-symbols:call-outline-sharp"  width={80} className="text-[#1E2F5C]"/>
-              <h4 className="mb-8 font-bold">Call Time</h4>
-              <div className="italic text-xl">
-                <p>Around 5:00 pm for the registration</p>
-                <p>We Can’t Wait to See You!</p>
-              </div>
+          {/* Call Time */}
+          <div className="flex flex-col items-center">
+            <Icon
+              icon="material-symbols:call-outline-sharp"
+              width={70}
+              className="text-[#1E2F5C]"
+            />
+            <h4 className="mt-4 mb-4 text-lg font-bold">Call Time</h4>
+            <div className="italic text-base sm:text-lg">
+              <p>Around 5:00 PM for registration</p>
+              <p>We Can’t Wait to See You!</p>
             </div>
-
           </div>
-
-      </section>  
-
-      <section className="h-[720px] bg-[#0f1629] my-14 flex items-center justify-center gap-16 px-20 py-10">
-        <div className="text-white w-1/2 flex flex-col gap-12 ">
-          <h3 className="text-8xl font-bold font-tangerine">Birthday Venue!</h3>
-          <p className="font-extralight text-xl">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
-          <div>
-            <h6 className="font-black text-4xl font-tangerine">Date</h6>
-            <p className="font-extralight text-3xl"> December 25th, 2025</p>
-          </div>
-
-            <div>
-            <h6 className="font-bold text-4xl font-tangerine">Time</h6>
-            <p className="font-extralight text-3xl">5:00 pm</p>
-          </div>
-
-            <div>
-            <h6 className="font-bold text-4xl font-tangerine">Place</h6>
-            <p className="font-extralight text-3xl"> Casa Eugenia Events Place</p>
-          </div>
-          
         </div>
-   
-         <div className="1/2 flex flex-col gap-4">
-          <iframe 
-          width="100%" 
-          height="300" 
-          src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=en&amp;q=5%204th%20St,%20Marikina,%201800%20Metro%20Manila+(Casa%20Eugenia%20Events%20Place)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed">
-            <a href="https://www.mapsdirections.info/it/calcola-la-popolazione-su-una-mappa/">popolazione per regione Italia mappa</a>
-            </iframe>
-            <div className="flex gap-3">
-              <img
-                src={place}
-                width={250}
-                className="h-3xl"
-              
-              />
-              <img
-                src={place2}
-                width={250}
-                className="h-3xl"
-              
-              />
-                <img
-                src={place3}
-                width={250}
-                className="h-3xl"
-              
-              />
-            </div>
-          </div>
+      </section>
 
-      
-      </section> 
+   <section className="bg-[#0f1629] my-14 flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-16 px-6 sm:px-10 lg:px-30 py-10">
+  {/* Left content */}
+  <div className="text-white w-full lg:w-1/2 flex flex-col gap-8 text-center lg:text-left">
+    <h3 className="text-5xl sm:text-6xl lg:text-8xl font-bold font-tangerine">
+      Birthday Venue!
+    </h3>
 
+    <p className="font-extralight text-base sm:text-lg lg:text-xl leading-relaxed">
+     Join us as we celebrate a night filled with joy, laughter, and unforgettable memories.
+    </p>
+
+    <div>
+      <h6 className="font-black text-3xl sm:text-4xl font-tangerine">Date</h6>
+      <p className="font-extralight text-2xl sm:text-3xl">
+        December 25th, 2025
+      </p>
+    </div>
+
+    <div>
+      <h6 className="font-bold text-3xl sm:text-4xl font-tangerine">Time</h6>
+      <p className="font-extralight text-2xl sm:text-3xl">5:00 PM</p>
+    </div>
+
+    <div>
+      <h6 className="font-bold text-3xl sm:text-4xl font-tangerine">Place</h6>
+      <p className="font-extralight text-2xl sm:text-3xl">
+        Casa Eugenia Events Place
+      </p>
+    </div>
+  </div>
+
+  {/* Right content */}
+  <div className="w-full lg:w-1/2 flex flex-col gap-6">
+    <iframe
+      className="w-full h-64 sm:h-80 rounded-lg"
+      src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=en&amp;q=5%204th%20St,%20Marikina,%201800%20Metro%20Manila+(Casa%20Eugenia%20Events%20Place)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+      loading="lazy"
+    ></iframe>
+
+    <div className="flex flex-wrap justify-center lg:justify-center gap-4">
+      <img
+        src={place}
+        alt="Venue view 1"
+        className="w-32 sm:w-40 lg:w-60 rounded-lg object-cover"
+      />
+      <img
+        src={place2}
+        alt="Venue view 2"
+        className="w-32 sm:w-40 lg:w-60 rounded-lg object-cover"
+      />
+      <img
+        src={place3}
+        alt="Venue view 3"
+        className="w-32 sm:w-40 lg:w-60 rounded-lg object-cover"
+      />
+    </div>
+  </div>
+</section>
 
       {/* Name Lists */}
       <div className="relative flex flex-col items-center gap-20 mt-10">
-      
-          <img 
-            src={design}
-            width={500}
-            color="#1E2F5C"
-            className="absolute left-0 top-80 text-[#1E2F5C]"
-          />
+        <img
+          src={design}
+          width={500}
+          color="#1E2F5C"
+          className="absolute left-0 top-80 text-[#1E2F5C] z-0 opacity-40 lg:opacity-100"
+        />
 
-            <img 
-            src={design2}
-            width={500}
-            color="#1E2F5C"
-            className="absolute right-0 top-200 text-[#1E2F5C]"
-          />
-      
+        <img
+          src={design2}
+          width={500}
+          color="#1E2F5C"
+          className="absolute right-0 top-200 text-[#1E2F5C] opacity-40 lg:opacity-100"
+        />
+
         <Namelist title="18 Roses" names={roses18Names} />
         <Namelist title="18 Candles" names={candles18Names} />
         <Namelist title="18 Blue Bills" names={bills18Names} />
